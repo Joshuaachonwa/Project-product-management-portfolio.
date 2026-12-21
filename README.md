@@ -22,6 +22,10 @@ Product manager focused on customer discovery, digital products, AI-enabled tran
 - Product analytics: SQL, Power BI, Snowflake, BigQuery
 - AI-enabled products, API integrations and workflow automation
 
+## Website and source
+
+This portfolio is a static site using [HTML](index.html), [CSS](styles.css) and [JavaScript](script.js). See the [local editing guide](EDITING.md) and [GitHub Pages publishing guide](PUBLISHING.md) for setup instructions.
+
 ## Connect
 
 [LinkedIn](https://www.linkedin.com/in/joshua-achonwa-167a29170/) · [GitHub](https://github.com/Joshuaachonwa)
